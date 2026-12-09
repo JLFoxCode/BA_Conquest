@@ -9,6 +9,11 @@ Builds of Conquest, a campaign mod for Broken Arrow. Private; play offline only.
 3. Run `ConquestUpdater.exe`. Windows may show "Windows protected your PC" because the program is not code-signed: "More info", then "Run anyway".
 4. The Updater finds the game folder (Broken Arrow must be installed through Steam) and installs Conquest. The `README.txt` in the zip says the rest.
 
-## Current build
+## Update an existing installation
 
-`ConquestUpdater-0.1.594.zip` (2026-12-09)
+Download the newest `Conquest-<version>-payload.zip`, open the Updater you already have and click "Install / update from zip...".
+
+## Current build (2026-12-09)
+
+- `ConquestUpdater-0.1.594.zip`: the Updater with the payload, for a new PC.
+- `Conquest-0.1.594-payload.zip`: the payload alone, for an update.
