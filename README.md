@@ -1,5 +1,7 @@
 # BA_Conquest
 
+Made by J_LFox.
+
 Builds of Conquest, a campaign mod for Broken Arrow. Private; play offline only.
 
 ## Download
@@ -15,5 +17,5 @@ Download the newest `Conquest-<version>-payload.zip`, open the Updater you alrea
 
 ## Current build (2026-12-09)
 
-- `ConquestUpdater-0.1.594.zip`: the Updater with the payload, for a new PC.
-- `Conquest-0.1.594-payload.zip`: the payload alone, for an update.
+- `ConquestUpdater-0.1.595.zip`: the Updater with the payload, for a new PC.
+- `Conquest-0.1.595-payload.zip`: the payload alone, for an update.
