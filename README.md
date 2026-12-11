@@ -11,7 +11,7 @@
 
 **Conquest** turns Broken Arrow into a real-time campaign: move armies across a map of Eastern Europe, take and build up cities, recruit and resupply your forces, and fight every clash as a regular Broken Arrow battle against the game's own AI.
 
-Made by J_LFox. This repository hosts the builds only; the source code is not public.
+Made by J_LFox.
 
 <p align="center"><img src="docs/theatre.jpg" alt="The campaign map" width="100%"></p>
 
@@ -29,14 +29,14 @@ Made by J_LFox. This repository hosts the builds only; the source code is not pu
 
 1. Open [Releases](../../releases) and download `ConquestLauncher.exe` from the newest release.
 2. Put it in any folder and run it. Windows may show "Windows protected your PC" because the program is not code-signed: "More info", then "Run anyway".
-3. The Launcher finds your game folder (Broken Arrow must be installed through Steam), downloads Conquest and installs it. Your game folder is not changed.
+3. The Launcher finds your game folder (Broken Arrow must be installed through Steam), downloads Conquest and installs it.
 
 ### Channels
 
 | Channel | What it is |
 |---|---|
-| **Stable** | Tested builds. The Launcher uses this channel by default. |
-| **Experimental** | Daily builds, marked as pre-releases here. Less tested; pick this channel in the Launcher for the newest features. |
+| **Stable** | Tested builds (default). |
+| **Experimental** | Daily builds, less tested. |
 
 The Launcher checks for new versions when it starts, can install any older version from its "Versions..." list, and updates itself when a newer Launcher is out. Every download is checked against the release's `SHA256SUMS.txt`, and your saves are backed up before each update.
 
@@ -47,8 +47,6 @@ The Launcher checks for new versions when it starts, can install any older versi
 
 ## Manual install (without the Launcher)
 
-The Launcher is the easy way on Windows. You can also install Conquest by hand; the Launcher does nothing more than this.
-
 ### Windows
 
 1. From the newest release, download `Conquest-<version>-payload.zip` and `Play-Conquest.bat`.
@@ -56,7 +54,7 @@ The Launcher is the easy way on Windows. You can also install Conquest by hand; 
 3. Put `Play-Conquest.bat` into the same folder. Open it in a text editor and set the `GAME=` line to your Broken Arrow folder (Steam: right-click Broken Arrow > Manage > Browse local files).
 4. Start Steam, then double-click `Play-Conquest.bat`. Keep its window open while you play.
 
-What the script does: it copies `version.dll` (MelonLoader's loader) into the game folder, starts `BrokenArrow.exe` directly with `--melonloader.basedir="<your Conquest folder>"`, and deletes `version.dll` from the game folder again when the game exits. The first start takes several minutes, and MelonLoader downloads a few components it needs (only then).
+The script copies `version.dll` into the game folder, starts `BrokenArrow.exe` with `--melonloader.basedir="<your Conquest folder>"` and deletes `version.dll` again when the game exits. The first start takes several minutes.
 
 **Important:** never start the normal game through Steam while `version.dll` is in the game folder. If the game crashed or the PC turned off while Conquest was running, delete `version.dll` from the game folder by hand.
 
@@ -65,8 +63,6 @@ What the script does: it copies `version.dll` (MelonLoader's loader) into the ga
 - **Uninstall:** delete your Conquest folder. Make sure no `version.dll` is left in the game folder.
 
 ### Linux (Steam with Proton) — not tested
-
-Broken Arrow runs on Linux through Proton, and MelonLoader works there with a DLL override. We have not tested Conquest on Linux yet; reports are welcome.
 
 1. Extract the payload zip into a folder, for example `~/Conquest`.
 2. Copy `~/Conquest/version.dll` into the game folder (Steam: Manage > Browse local files).
@@ -79,7 +75,7 @@ To play the normal game again, delete `version.dll` from the game folder and cle
 
 ### macOS — not supported
 
-Broken Arrow has no macOS version, so Conquest does not run on a Mac directly. If you play the Windows version through a compatibility layer (for example CrossOver), the Windows steps above may work inside it; we have not tested that.
+Broken Arrow has no macOS version. Through a compatibility layer such as CrossOver, the Windows steps may work (not tested).
 
 ## Credits and licences
 
@@ -87,7 +83,7 @@ Broken Arrow has no macOS version, so Conquest does not run on a Mac directly. I
 - Map pictures rendered from [Natural Earth](https://www.naturalearthdata.com) (public domain) and Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2017), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - .NET libraries by Microsoft (MIT).
 
-Each release has the full texts in `THIRD-PARTY-NOTICES.txt`.
+Full texts: `THIRD-PARTY-NOTICES.txt` in each release.
 
 ## Disclaimer
 
