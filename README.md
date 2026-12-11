@@ -1,21 +1,49 @@
-# BA_Conquest
+# Conquest for Broken Arrow
 
-Made by J_LFox.
+<p align="center"><img src="docs/banner.jpg" alt="Conquest - a campaign mod for Broken Arrow" width="100%"></p>
 
-Builds of **Conquest**, a campaign mod for Broken Arrow. Offline / singleplayer only. The source code is not public; this repository only hosts the builds.
+<p align="center">
+  <a href="../../releases"><img alt="Newest version" src="https://img.shields.io/github/v/release/JLFoxCode/BA_Conquest?include_prereleases&label=newest&color=3fb37f"></a>
+  <a href="../../releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/JLFoxCode/BA_Conquest/total?color=3fb37f"></a>
+  <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-555">
+  <img alt="Singleplayer" src="https://img.shields.io/badge/mode-singleplayer%20%2F%20offline-555">
+</p>
 
-## Download
+**Conquest** turns Broken Arrow into a real-time campaign: move armies across a map of Eastern Europe, take and build up cities, recruit and resupply your forces, and fight every clash as a regular Broken Arrow battle against the game's own AI.
+
+Made by J_LFox. This repository hosts the builds only; the source code is not public.
+
+<p align="center"><img src="docs/theatre.jpg" alt="The campaign map" width="100%"></p>
+
+## Features
+
+- **Campaign map** of Eastern Europe in real time, with pause and three speeds, fog of war and front lines; several theatres, from the Baltic States to the Black Sea, with up to 12 factions.
+- **Nodes and buildings**: cities level up, buildings bring income, defence and recruiting, and every node you hold has a garrison.
+- **Armies** built with the deck builder's limits. Every unit has one life: losses stay lost, damage has to be repaired and ammunition refilled with supply.
+- **Battles** are real Broken Arrow battles on the game's own maps, with the armies that meet on the campaign map.
+- **DLC aware**: you only get units, specializations and maps of the DLCs you own.
+
+<p align="center"><img src="docs/node.jpg" alt="A node with its buildings and garrison" width="100%"></p>
+
+## Download (Windows)
 
 1. Open [Releases](../../releases) and download `ConquestLauncher.exe` from the newest release.
 2. Put it in any folder and run it. Windows may show "Windows protected your PC" because the program is not code-signed: "More info", then "Run anyway".
 3. The Launcher finds your game folder (Broken Arrow must be installed through Steam), downloads Conquest and installs it. Your game folder is not changed.
 
-## Channels
+### Channels
 
-- **Stable**: tested builds. The Launcher uses this channel by default.
-- **Experimental**: daily builds, marked as pre-releases here. Less tested; choose this channel in the Launcher if you want the newest features.
+| Channel | What it is |
+|---|---|
+| **Stable** | Tested builds. The Launcher uses this channel by default. |
+| **Experimental** | Daily builds, marked as pre-releases here. Less tested; pick this channel in the Launcher for the newest features. |
 
 The Launcher checks for new versions when it starts, can install any older version from its "Versions..." list, and updates itself when a newer Launcher is out. Every download is checked against the release's `SHA256SUMS.txt`, and your saves are backed up before each update.
+
+## Playing
+
+- **Play with mod** starts Broken Arrow with Conquest. MelonLoader is only placed in the game folder for that session and removed when the game exits.
+- **Play without mod** starts the normal game through Steam, with the anti-cheat. Use it for any online play.
 
 ## Manual install (without the Launcher)
 
@@ -53,7 +81,14 @@ To play the normal game again, delete `version.dll` from the game folder and cle
 
 Broken Arrow has no macOS version, so Conquest does not run on a Mac directly. If you play the Windows version through a compatibility layer (for example CrossOver), the Windows steps above may work inside it; we have not tested that.
 
-## Playing
+## Credits and licences
 
-- **Play with mod** starts Broken Arrow with Conquest. MelonLoader is only placed in the game folder for that session and removed when the game exits.
-- **Play without mod** starts the normal game through Steam, with the anti-cheat. Use it for any online play.
+- [MelonLoader](https://github.com/LavaGang/MelonLoader) by Lava Gang (Apache 2.0), shipped unmodified, with the libraries it bundles.
+- Map pictures rendered from [Natural Earth](https://www.naturalearthdata.com) (public domain) and Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2017), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- .NET libraries by Microsoft (MIT).
+
+Each release has the full texts in `THIRD-PARTY-NOTICES.txt`.
+
+## Disclaimer
+
+Conquest is a free, unofficial fan mod. It is not made, endorsed or supported by Steel Balalaika or Slitherine. Broken Arrow and all its content belong to their owners; you need your own copy of the game, and Conquest ships none of its files. Conquest is for singleplayer and offline play only. It is provided as is, without warranty; use it at your own risk.
