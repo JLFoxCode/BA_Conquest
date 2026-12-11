@@ -2,20 +2,22 @@
 
 Made by J_LFox.
 
-Builds of Conquest, a campaign mod for Broken Arrow. Private; play offline only.
+Builds of **Conquest**, a campaign mod for Broken Arrow. Offline / singleplayer only. The source code is not public; this repository only hosts the builds.
 
 ## Download
 
-1. Download the newest `ConquestUpdater-<version>.zip` from this repository (open the file, then "Download raw file").
-2. Extract it to any folder. It holds `ConquestUpdater.exe` and the matching `Conquest-<version>-payload.zip`; keep them together.
-3. Run `ConquestUpdater.exe`. Windows may show "Windows protected your PC" because the program is not code-signed: "More info", then "Run anyway".
-4. The Updater finds the game folder (Broken Arrow must be installed through Steam) and installs Conquest. The `README.txt` in the zip says the rest.
+1. Open [Releases](../../releases) and download `ConquestLauncher.exe` from the newest release.
+2. Put it in any folder and run it. Windows may show "Windows protected your PC" because the program is not code-signed: "More info", then "Run anyway".
+3. The Launcher finds your game folder (Broken Arrow must be installed through Steam), downloads Conquest and installs it. Your game folder is not changed.
 
-## Update an existing installation
+## Channels
 
-Download the newest `Conquest-<version>-payload.zip`, open the Updater you already have and click "Install / update from zip...".
+- **Stable**: tested builds. The Launcher uses this channel by default.
+- **Experimental**: daily builds, marked as pre-releases here. Less tested; choose this channel in the Launcher if you want the newest features.
 
-## Current build (2026-12-11)
+The Launcher checks for new versions when it starts, can install any older version from its "Versions..." list, and updates itself when a newer Launcher is out. Every download is checked against the release's `SHA256SUMS.txt`, and your saves are backed up before each update.
 
-- `ConquestUpdater-0.1.595.zip`: the Updater (unchanged since), for a new PC: install it, then install the payload below with "Install / update from zip...". The Updater bundled with the newest payload is over GitHub's 100 MB file limit.
-- `Conquest-0.1.711-payload.zip`: the payload alone, for an update.
+## Playing
+
+- **Play with mod** starts Broken Arrow with Conquest. MelonLoader is only placed in the game folder for that session and removed when the game exits.
+- **Play without mod** starts the normal game through Steam, with the anti-cheat. Use it for any online play.
