@@ -15,7 +15,7 @@ Builds of Conquest, a campaign mod for Broken Arrow. Private; play offline only.
 
 Download the newest `Conquest-<version>-payload.zip`, open the Updater you already have and click "Install / update from zip...".
 
-## Current build (2026-12-09)
+## Current build (2026-12-11)
 
-- `ConquestUpdater-0.1.595.zip`: the Updater with the payload, for a new PC.
-- `Conquest-0.1.595-payload.zip`: the payload alone, for an update.
+- `ConquestUpdater-0.1.595.zip`: the Updater (unchanged since), for a new PC: install it, then install the payload below with "Install / update from zip...". The Updater bundled with the newest payload is over GitHub's 100 MB file limit.
+- `Conquest-0.1.711-payload.zip`: the payload alone, for an update.
