@@ -27,7 +27,7 @@ Made by J_LFox.
 
 ## Download (Windows)
 
-1. Download [ConquestLauncher.exe](https://github.com/JLFoxCode/BA_Conquest/releases/download/v0.1.764/ConquestLauncher.exe).
+1. Download [ConquestLauncher.exe](https://github.com/JLFoxCode/BA_Conquest/releases/download/v0.1.765/ConquestLauncher.exe).
 2. Put it in any folder and run it. Windows may show "Windows protected your PC" because the program is not code-signed: "More info", then "Run anyway".
 3. The Launcher finds your game folder (Broken Arrow must be installed through Steam), downloads Conquest and installs it.
 
