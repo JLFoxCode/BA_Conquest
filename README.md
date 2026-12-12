@@ -36,7 +36,7 @@ Made by J_LFox.
 | Channel | What it is |
 |---|---|
 | **Stable** | Tested builds (default). |
-| **Experimental** | Daily builds, less tested. |
+| **Experimental** | The newest version, before it becomes Stable. |
 
 The Launcher checks for new versions when it starts and every 30 minutes. A banner at the top shows the newest Launcher, Experimental and Stable version. "Versions..." installs any Conquest version and marks those that need a newer Launcher; "Launcher versions..." installs any Launcher version. Each release names the Launcher it needs. Every download is checked against the release's `SHA256SUMS.txt`, and your saves are backed up before each update.
 
