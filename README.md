@@ -38,7 +38,7 @@ Made by J_LFox.
 | **Stable** | Tested builds (default). |
 | **Experimental** | Daily builds, less tested. |
 
-The Launcher checks for new versions when it starts and every 30 minutes and offers to install them, a newer Launcher first. Its "Versions..." list installs any older version and marks those that need a newer Launcher. Each release names the Launcher it needs. Every download is checked against the release's `SHA256SUMS.txt`, and your saves are backed up before each update.
+The Launcher checks for new versions when it starts and every 30 minutes. A banner at the top shows the newest Launcher, Experimental and Stable version. "Versions..." installs any Conquest version and marks those that need a newer Launcher; "Launcher versions..." installs any Launcher version. Each release names the Launcher it needs. Every download is checked against the release's `SHA256SUMS.txt`, and your saves are backed up before each update.
 
 ## Playing
 
