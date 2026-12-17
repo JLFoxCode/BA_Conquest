@@ -35,15 +35,18 @@ Made by J_LFox.
 
 | Channel | What it is |
 |---|---|
-| **Stable** | Tested builds (default). |
+| **Stable** | Tested builds (default). There is no Stable release yet: until there is, the Launcher installs Experimental and tells you once when Stable arrives. |
 | **Experimental** | The newest version, before it becomes Stable. |
 
-The Launcher checks for new versions when it starts and every 30 minutes. A banner at the top shows the newest Launcher, Experimental and Stable version. "Versions..." installs any Conquest version and marks those that need a newer Launcher; "Launcher versions..." installs any Launcher version. Each release names the Launcher it needs. Every download is checked against the release's `SHA256SUMS.txt`, and your saves are backed up before each update.
+The Launcher has three pages. **Play** starts the game, shows the installed version, the Broken Arrow version it is made for and what is new, and offers an update when there is one. **Versions** lists every Conquest version per channel, with the Broken Arrow version each one needs, and the Launcher's own versions; it also installs from a zip. **Settings** holds the folders, the backups, both channels and repair and remove.
+
+The Launcher checks for new versions when it starts and every 5 minutes. Each release names the Launcher it needs. Every download is checked against the release's `SHA256SUMS.txt`, a download can be cancelled, and your saves are backed up before each update (the newest three update backups are kept).
 
 ## Playing
 
-- **Play with mod** starts Broken Arrow with Conquest. MelonLoader is only placed in the game folder for that session and removed when the game exits.
-- **Play without mod** starts the normal game through Steam, with the anti-cheat. Use it for any online play.
+- **Play Conquest** starts Broken Arrow with Conquest. MelonLoader is only placed in the game folder for that session and removed when the game exits.
+- **Play without mod** starts the normal game through Steam, with the anti-cheat. Use it for any online play. Until that game has closed again, the Launcher does not start Conquest.
+- When Steam has updated Broken Arrow since Conquest last ran, the Launcher asks once before it starts Conquest.
 
 ## Manual install (without the Launcher)
 
