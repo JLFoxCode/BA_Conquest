@@ -5,7 +5,7 @@
 <p align="center"><a href="https://github.com/JLFoxCode/BA_Conquest/releases/latest"><img src="docs/download.png" alt="Download here: the newest Stable release" width="100%"></a></p>
 
 <p align="center">
-  <a href="https://github.com/JLFoxCode/BA_Conquest/releases?q=prerelease%3Afalse&expanded=true"><img alt="Stable" src="https://img.shields.io/github/v/release/JLFoxCode/BA_Conquest?filter=stable-v*&label=stable&color=3fb37f"></a>
+  <a href="https://github.com/JLFoxCode/BA_Conquest/releases?q=prerelease%3Afalse&expanded=true"><img alt="Stable" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FJLFoxCode%2FBA_Conquest%2Fmain%2Fbadges%2Fstable.json"></a>
   <a href="https://github.com/JLFoxCode/BA_Conquest/releases?q=prerelease%3Atrue+Experimental&expanded=true"><img alt="Experimental" src="https://img.shields.io/github/v/release/JLFoxCode/BA_Conquest?include_prereleases&filter=v*&label=experimental&color=d9a53f"></a>
   <a href="../../releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/JLFoxCode/BA_Conquest/total?color=3fb37f"></a>
   <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-555">
