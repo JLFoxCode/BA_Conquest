@@ -20,10 +20,14 @@ Made by J_LFox.
 
 ## Features
 
-- **Campaign map** of Eastern Europe in real time, with pause and three speeds, fog of war and front lines; several theatres, from the Baltic States to the Black Sea, with up to 12 factions.
-- **Nodes and buildings**: cities level up, buildings bring income, defence and recruiting, and every node you hold has a garrison.
-- **Armies** built with the deck builder's limits. Every unit has one life: losses stay lost, damage has to be repaired and ammunition refilled with supply.
-- **Battles** are real Broken Arrow battles on the game's own maps, with the armies that meet on the campaign map.
+- **Campaign map** in real time, with pause and three speeds, fog of war and front lines; several theatres from the Baltic States to the Black Sea, up to 12 factions, and your own starting area and battle points.
+- **Nodes and buildings**: nodes level up, buildings bring income, supply, defence, recruiting and intel, and add to their node's garrison.
+- **Armies** recruited in the game's own army builder. Every unit has one life: losses stay lost, damage is repaired and ammunition refilled with supply. Equipment unlocks with building levels, and veterans may survive being destroyed.
+- **Officers** from your Command Center, with random ranks, experience and promotions, leading an army or governing a node.
+- **Special forces** sneak into enemy nodes to take out officers or sabotage buildings; an **Intel Center** and **spy drones** show what the enemy is doing.
+- **Battles** are real Broken Arrow battles on the game's own maps against the game's own AI, with the armies and garrisons that meet on the campaign map, each node with its own capture points. Or auto-resolve them.
+- **Map editor** to build your own campaigns; community maps are shared as one file through the Launcher.
+- **13 languages**, following the game's language.
 - **DLC aware**: you only get units, specializations and maps of the DLCs you own.
 
 <p align="center"><img src="docs/node.jpg" alt="A node with its buildings and garrison" width="100%"></p>
@@ -46,7 +50,7 @@ The release list holds three kinds of releases. Each title starts with its kind:
 
 You never need to download anything from these lists yourself: the Launcher does it. To switch between Stable and Experimental, open **Versions** in the Launcher.
 
-The Launcher has three pages. **Play** starts the game, shows the installed version, the Broken Arrow version it is made for and what is new, and offers an update when there is one. **Versions** lists every Conquest version per channel, with the Broken Arrow version each one needs, and the Launcher's own versions; it also installs from a zip. **Settings** holds the folders, the backups, both channels and repair and remove.
+The Launcher has four pages. **Play** starts the game, shows the installed version, the Broken Arrow version it is made for and what is new, and offers an update when there is one. **Versions** lists every Conquest version per channel and the Launcher's own versions; it also installs from a zip. **Maps** imports, exports and deletes community maps. **Settings** holds the folders, the backups, the channel and repair and remove.
 
 The Launcher checks for new versions when it starts and every 5 minutes. Each release names the Launcher it needs. Every download is checked against the release's `SHA256SUMS.txt`, a download can be cancelled, and your saves are backed up before each update (the newest three update backups are kept).
 
@@ -54,7 +58,6 @@ The Launcher checks for new versions when it starts and every 5 minutes. Each re
 
 - **Play Conquest** starts Broken Arrow with Conquest. MelonLoader is only placed in the game folder for that session and removed when the game exits.
 - **Play without mod** starts the normal game through Steam, with the anti-cheat. Use it for any online play. Until that game has closed again, the Launcher does not start Conquest.
-- When Steam has updated Broken Arrow since Conquest last ran, the Launcher asks once before it starts Conquest.
 
 ## Manual install (without the Launcher)
 
@@ -91,7 +94,7 @@ Broken Arrow has no macOS version. Through a compatibility layer such as CrossOv
 ## Credits and licences
 
 - [MelonLoader](https://github.com/LavaGang/MelonLoader) by Lava Gang (Apache 2.0), shipped unmodified, with the libraries it bundles.
-- Map pictures rendered from [Natural Earth](https://www.naturalearthdata.com) (public domain) and Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2017), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Map pictures rendered from [Natural Earth](https://www.naturalearthdata.com) (public domain) and Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - .NET libraries by Microsoft (MIT).
 
 Full texts: `THIRD-PARTY-NOTICES.txt` in each release.
