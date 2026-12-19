@@ -2,6 +2,8 @@
 
 <p align="center"><img src="docs/banner.jpg" alt="Conquest - a campaign mod for Broken Arrow" width="100%"></p>
 
+<p align="center"><a href="https://github.com/JLFoxCode/BA_Conquest/releases/latest"><img src="docs/download.png" alt="Download here: the newest Stable release" width="100%"></a></p>
+
 <p align="center">
   <a href="https://github.com/JLFoxCode/BA_Conquest/releases?q=prerelease%3Afalse&expanded=true"><img alt="Stable" src="https://img.shields.io/github/v/release/JLFoxCode/BA_Conquest?filter=stable-v*&label=stable&color=3fb37f"></a>
   <a href="https://github.com/JLFoxCode/BA_Conquest/releases?q=prerelease%3Atrue+Experimental&expanded=true"><img alt="Experimental" src="https://img.shields.io/github/v/release/JLFoxCode/BA_Conquest?include_prereleases&filter=v*&label=experimental&color=d9a53f"></a>
@@ -28,7 +30,7 @@ Made by J_LFox.
 
 ## Download (Windows)
 
-1. Download [ConquestLauncher.exe](https://github.com/JLFoxCode/BA_Conquest/releases/download/stable-v1.0.0/ConquestLauncher.exe).
+1. Download [ConquestLauncher.exe](https://github.com/JLFoxCode/BA_Conquest/releases/latest/download/ConquestLauncher.exe).
 2. Put it in any folder and run it. Windows may show "Windows protected your PC" because the program is not code-signed: "More info", then "Run anyway".
 3. The Launcher finds your game folder (Broken Arrow must be installed through Steam), downloads Conquest and installs it.
 
