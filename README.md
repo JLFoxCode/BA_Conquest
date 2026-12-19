@@ -3,7 +3,8 @@
 <p align="center"><img src="docs/banner.jpg" alt="Conquest - a campaign mod for Broken Arrow" width="100%"></p>
 
 <p align="center">
-  <a href="../../releases"><img alt="Newest version" src="https://img.shields.io/github/v/release/JLFoxCode/BA_Conquest?include_prereleases&label=newest&color=3fb37f"></a>
+  <a href="https://github.com/JLFoxCode/BA_Conquest/releases?q=prerelease%3Afalse&expanded=true"><img alt="Stable" src="https://img.shields.io/github/v/release/JLFoxCode/BA_Conquest?filter=stable-v*&label=stable&color=3fb37f"></a>
+  <a href="https://github.com/JLFoxCode/BA_Conquest/releases?q=prerelease%3Atrue+Experimental&expanded=true"><img alt="Experimental" src="https://img.shields.io/github/v/release/JLFoxCode/BA_Conquest?include_prereleases&filter=v*&label=experimental&color=d9a53f"></a>
   <a href="../../releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/JLFoxCode/BA_Conquest/total?color=3fb37f"></a>
   <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-555">
   <img alt="Singleplayer" src="https://img.shields.io/badge/mode-singleplayer%20%2F%20offline-555">
@@ -31,12 +32,17 @@ Made by J_LFox.
 2. Put it in any folder and run it. Windows may show "Windows protected your PC" because the program is not code-signed: "More info", then "Run anyway".
 3. The Launcher finds your game folder (Broken Arrow must be installed through Steam), downloads Conquest and installs it.
 
-### Channels
+### Releases
 
-| Channel | What it is |
-|---|---|
-| **Stable** | Tested builds (default). There is no Stable release yet: until there is, the Launcher installs Experimental and tells you once when Stable arrives. |
-| **Experimental** | The newest version, before it becomes Stable. |
+The release list holds three kinds of releases. Each title starts with its kind:
+
+| Kind | What it is | Where |
+|---|---|---|
+| **Stable** | The version to play (default). It only gets fixes. | [Stable releases](https://github.com/JLFoxCode/BA_Conquest/releases?q=prerelease%3Afalse&expanded=true) |
+| **Experimental** | New features before they come to Stable; may have bugs. Stable and Experimental count their versions apart. | [Experimental releases](https://github.com/JLFoxCode/BA_Conquest/releases?q=prerelease%3Atrue+Experimental&expanded=true) |
+| **Assets** | Extra downloads the Launcher fetches when you need them, like the world map for the map editor. | [Assets](https://github.com/JLFoxCode/BA_Conquest/releases?q=Assets&expanded=true) |
+
+You never need to download anything from these lists yourself: the Launcher does it. To switch between Stable and Experimental, open **Versions** in the Launcher.
 
 The Launcher has three pages. **Play** starts the game, shows the installed version, the Broken Arrow version it is made for and what is new, and offers an update when there is one. **Versions** lists every Conquest version per channel, with the Broken Arrow version each one needs, and the Launcher's own versions; it also installs from a zip. **Settings** holds the folders, the backups, both channels and repair and remove.
 
